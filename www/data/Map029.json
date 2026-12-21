@@ -931,7 +931,7 @@
             { "code": 230, "indent": 0, "parameters": [8] },
             { "code": 235, "indent": 0, "parameters": [1] },
             { "code": 101, "indent": 0, "parameters": ["", 0, 0, 2] },
-            { "code": 401, "indent": 0, "parameters": ["Грустная клоунская кукла..."] },
+            { "code": 401, "indent": 0, "parameters": ["Грустная кукла-клоун..."] },
             { "code": 0, "indent": 0, "parameters": [] }
           ],
           "moveFrequency": 3,
@@ -988,7 +988,7 @@
             { "code": 230, "indent": 0, "parameters": [8] },
             { "code": 235, "indent": 0, "parameters": [1] },
             { "code": 101, "indent": 0, "parameters": ["", 0, 0, 2] },
-            { "code": 401, "indent": 0, "parameters": ["Грустная клоунская кукла..."] },
+            { "code": 401, "indent": 0, "parameters": ["Грустная кукла-клоун..."] },
             { "code": 0, "indent": 0, "parameters": [] }
           ],
           "moveFrequency": 3,

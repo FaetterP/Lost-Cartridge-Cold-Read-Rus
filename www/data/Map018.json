@@ -474,7 +474,7 @@
             { "code": 412, "indent": 1, "parameters": [] },
             { "code": 122, "indent": 1, "parameters": [4, 4, 0, 3, 7, 2, 0] },
             { "code": 101, "indent": 1, "parameters": ["", 0, 1, 2] },
-            { "code": 401, "indent": 1, "parameters": ["\\v[4] ячейки заполнены."] },
+            { "code": 401, "indent": 1, "parameters": ["Заполнено ячеек: \\v[4]."] },
             { "code": 101, "indent": 1, "parameters": ["", 0, 2, 2] },
             { "code": 401, "indent": 1, "parameters": [""] },
             { "code": 0, "indent": 1, "parameters": [] },
