@@ -315,7 +315,7 @@
             { "code": 101, "indent": 0, "parameters": ["", 0, 0, 0] },
             { "code": 401, "indent": 0, "parameters": ["...Похоже, мне придётся пойти другой дорогой."] },
             { "code": 101, "indent": 0, "parameters": ["", 0, 0, 0] },
-            { "code": 401, "indent": 0, "parameters": ["Но следующая дорога..."] },
+            { "code": 401, "indent": 0, "parameters": ["Но другая дорога..."] },
             {
               "code": 205,
               "indent": 0,

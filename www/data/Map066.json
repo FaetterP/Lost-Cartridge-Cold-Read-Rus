@@ -172,7 +172,7 @@
             { "code": 101, "indent": 1, "parameters": ["", 0, 0, 2] },
             { "code": 401, "indent": 1, "parameters": ["Я взял \\c[4]кошелёк\\c[0] с грязного пола туалета и положил его в карман."] },
             { "code": 101, "indent": 1, "parameters": ["", 0, 0, 2] },
-            { "code": 401, "indent": 1, "parameters": ["Если я найду его владельца, я найду его владельца."] },
+            { "code": 401, "indent": 1, "parameters": ["Если я найду его владельца, то я найду его владельца."] },
             { "code": 0, "indent": 1, "parameters": [] },
             { "code": 402, "indent": 0, "parameters": [2, "Предметы"] },
             { "code": 117, "indent": 1, "parameters": [45] },
@@ -696,7 +696,7 @@
           "image": { "tileId": 0, "characterName": "", "direction": 8, "pattern": 1, "characterIndex": 1 },
           "list": [
             { "code": 101, "indent": 0, "parameters": ["", 0, 0, 2] },
-            { "code": 401, "indent": 0, "parameters": ["За листом оргстекла скрывается большой список правил поведения в ванной комнате."] },
+            { "code": 401, "indent": 0, "parameters": ["За листом оргстекла скрывается большой список правил поведения в туалете."] },
             { "code": 102, "indent": 0, "parameters": [["Осмотреть", "Взять", "Предметы", "Назад"], 3, 0, 1, 0] },
             { "code": 402, "indent": 0, "parameters": [0, "Осмотреть"] },
             { "code": 101, "indent": 1, "parameters": ["", 0, 0, 2] },
